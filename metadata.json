@@ -1,0 +1,6 @@
+{
+  "name": "Disha",
+  "description": "Personal AI Career OS guiding students from Class 10 and college through career discovery, structured skill roadmaps, real projects, opportunities, and weekly action plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
